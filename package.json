@@ -166,7 +166,7 @@
     "sass-loader": "10.4.1",
     "semver": "7.6.2",
     "sinon": "7.5.0",
-    "storybook": "8.3.5",
+    "storybook": "8.6.17",
     "stream-browserify": "3.0.0",
     "stream-http": "3.2.0",
     "style-loader": "2.0.0",
@@ -181,7 +181,7 @@
     "typescript": "5.7.3",
     "typescript-plugin-css-modules": "5.1.0",
     "typescript-plugin-styled-components": "3.0.0",
-    "webpack": "5.97.1",
+    "webpack": "5.104.1",
     "webpack-cli": "5.1.4"
   },
   "dependencies": {
@@ -207,7 +207,7 @@
     "async": "^3.2.4",
     "bignumber.js": "^9.0.2",
     "core-js": "^3.9.1",
-    "darkreader": "^4.9.87",
+    "darkreader": "^4.9.117",
     "date-fns": "^2.15.0",
     "jszip": "^3.8.0",
     "page-metadata-parser": "^1.1.3",
